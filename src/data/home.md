@@ -7,26 +7,31 @@ Software Engineer / Open Source Maintainer / DevRel
 - [Blog](https://blog.tanahiro2010.com/)
 - [X](https://x.com/tanahiro2010)
 - [GitHub](https://github.com/tanahiro2010)
-- [GitHub Sponsors](https://github.com/sponsors/tanahiro2010)
+
+
+# Hirohisa Tanaka
+
+Software Engineer / OSS Maintainer / DevRel
+
+- [Slides](https://slides.tanahiro2010.com/)
+- [Blog](https://blog.tanahiro2010.com/)
+- [X](https://x.com/tanahiro2010)
+- [GitHub](https://github.com/tanahiro2010)
 
 ## About
 
-- Software Engineer / Open Source Maintainer / DevRel
-- Maintainer of ccusage and Dupin
-- Founder of Under18 Developers
+- Software Engineer / DevRel / Technical Speaker
 - Hono / Cloudflare Workers / TypeScript / Rust / Go
-- Open Source Developer / Community Organizer / Technical Speaker
-- Interested in building reliable software, improving developer experiences, and contributing to open source ecosystems
+- OSS Maintainer (ccusage, Dupin) / Community Organizer
 
 ## Interests
 
-- Backend / Frontend / Serverless / Security
-- Developer Tools / Frameworks / OSS
+- Backend / Serverless / Security / Performance
+- Developer Tools / Frameworks / OSS / DX
 - Software Testing / Formal Verification / Static Analysis
-- Performance Optimization / Runtime Internals
-- Programming Languages / Compilers
-- AI Agents / Agentic Development
-- Developer Experience / Developer Relations / Community
+- Programming Languages / Compilers / AI Agents
+- Developer Relations / Community
+
 
 ## Open Source Maintainership
 
