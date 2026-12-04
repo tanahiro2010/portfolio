@@ -372,62 +372,6 @@ The event brought together approximately 60 participants and 20 speakers.
 
 Selected contributions to open source projects, including bug fixes, technical investigations, security reports, documentation improvements, architectural proposals, and code reviews.
 
-### Developer Tools and Runtimes
-
-<details>
-<summary><a href="https://github.com/ccusage/ccusage">ccusage/ccusage</a> - CLI usage analytics for AI coding tools</summary>
-
-Maintainer of ccusage, contributing to project maintenance, performance investigations, and code reviews.
-
-Areas of contribution include:
-
-- Identifying potential performance optimization opportunities
-- Reviewing changes to data processing and aggregation logic
-- Evaluating the impact of implementation changes on memory consumption
-- Assessing trade-offs between execution speed, memory efficiency, and maintainability
-- Reviewing performance-related pull requests and regression fixes
-
-Selected pull request reviews:
-
-- [#2642](https://github.com/ccusage/ccusage/pull/2642)
-- [#2643](https://github.com/ccusage/ccusage/pull/2643)
-- [#2645](https://github.com/ccusage/ccusage/pull/2645)
-
-</details>
-
-<details>
-<summary><a href="https://github.com/dupinapp/dupin">dupinapp/dupin</a> - Open source extensible macOS launcher</summary>
-
-Maintainer and continuous contributor to Dupin.
-
-Contributions span the launcher interface, extension system, settings interface, developer tooling, and upstream dependency investigations.
-
-Selected contributions include:
-
-- Improving vertical spacing in empty-selection states ([#545](https://github.com/dupinapp/dupin/pull/545))
-- Improving responsive behavior in the extension management interface ([#558](https://github.com/dupinapp/dupin/pull/558))
-- Contributing follow-up improvements to the extension interface ([#559](https://github.com/dupinapp/dupin/pull/559))
-- Investigating Japanese IME input failures and interactions with the underlying windowing framework ([#561](https://github.com/dupinapp/dupin/issues/561))
-- Investigating upstream framework behavior and collaborating on fixes
-- Contributing to discussions about extension entry point conventions
-- Proposing improvements to launcher appearance configuration
-- Investigating extension permission handling and initialization behavior
-- Investigating extension state persistence and panel lifecycle issues
-- Investigating extension installation and update workflows
-- Developing extensions and independent framework tooling for the Dupin ecosystem
-
-Selected pull request reviews:
-
-- [#575](https://github.com/dupinapp/dupin/pull/575)
-- [#576](https://github.com/dupinapp/dupin/pull/576)
-- [#580](https://github.com/dupinapp/dupin/pull/580)
-- [#604](https://github.com/dupinapp/dupin/pull/604)
-- [#611](https://github.com/dupinapp/dupin/pull/611)
-- [#619](https://github.com/dupinapp/dupin/pull/619)
-
-</details>
-
-<details>
 <summary><a href="https://github.com/anomalyco/rune">anomalyco/rune</a> - Rust UI framework</summary>
 
 Investigated and reported an upstream issue encountered during the development and maintenance of Dupin.
@@ -565,8 +509,6 @@ Contributions included:
 - Correcting typos in class names and return values
 
 </details>
-
-### Web Applications and Community Infrastructure
 
 <details>
 <summary><a href="https://github.com/gdg-jp/gdgjp">gdg-jp/gdgjp</a> - Community platform for Google Developer Groups in Japan</summary>
