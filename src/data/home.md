@@ -1,25 +1,91 @@
+
 # Hirohisa Tanaka
 
-Web Application Developer / DevRel
+Software Engineer / Open Source Maintainer / DevRel
 
 - [Slides](https://slides.tanahiro2010.com/)
 - [Blog](https://blog.tanahiro2010.com/)
 - [X](https://x.com/tanahiro2010)
 - [GitHub](https://github.com/tanahiro2010)
+- [GitHub Sponsors](https://github.com/sponsors/tanahiro2010)
 
 ## About
 
-- Web Application Developer / DevRel
+- Software Engineer / Open Source Maintainer / DevRel
+- Maintainer of ccusage and Dupin
+- Founder of Under18 Developers
 - Hono / Cloudflare Workers / TypeScript / Rust / Go
-- Open Source Developer / Community Organizer
+- Open Source Developer / Community Organizer / Technical Speaker
+- Interested in building reliable software, improving developer experiences, and contributing to open source ecosystems
 
 ## Interests
 
 - Backend / Frontend / Serverless / Security
 - Developer Tools / Frameworks / OSS
 - Software Testing / Formal Verification / Static Analysis
+- Performance Optimization / Runtime Internals
+- Programming Languages / Compilers
 - AI Agents / Agentic Development
-- Developer Relations / Community
+- Developer Experience / Developer Relations / Community
+
+## Open Source Maintainership
+
+<details>
+<summary>2026 - Present - <a href="https://github.com/ccusage/ccusage">ccusage</a> - Maintainer</summary>
+
+An open source CLI tool for analyzing usage and costs of Claude Code, Codex, and other AI coding tools, with approximately 20,000 GitHub stars as of December 2026.
+
+Invited to join the maintainership team in December 2026 after identifying potential performance improvements and discussing optimization opportunities.
+
+Areas of involvement include:
+
+- Reviewing pull requests and evaluating implementation approaches
+- Investigating performance bottlenecks and optimization opportunities
+- Evaluating memory consumption and computational overhead
+- Balancing performance, correctness, and maintainability
+- Reviewing architectural changes and regression risks
+- Supporting the continued development and maintenance of the project
+
+</details>
+
+<details>
+<summary>2026 - Present - <a href="https://github.com/dupinapp/dupin">Dupin</a> - Maintainer</summary>
+
+An open source extensible launcher for macOS, built with Rust.
+
+Initially joined the project as an external contributor, contributing bug reports, pull requests, implementation proposals, and extension development.
+
+Areas of involvement include:
+
+- Reviewing pull requests and discussing architectural decisions
+- Investigating issues across the launcher, extension runtime, and underlying UI framework
+- Improving the user experience of the launcher and its settings interface
+- Improving extension development workflows and developer experience
+- Investigating extension permission handling and lifecycle behavior
+- Contributing to responsive layouts and accessibility improvements
+- Investigating Japanese IME compatibility
+- Collaborating with upstream maintainers when issues originate in external dependencies
+- Participating in discussions about the technical direction of the project
+- Developing extensions and independent tooling for the Dupin ecosystem
+
+</details>
+
+<details>
+<summary>2025 - Present - <a href="https://github.com/sf-kosen/Nanase-Bot">Nanase-Bot</a> - Maintainer</summary>
+
+An open source Discord bot for the SF-Kosen community.
+
+Involved from the initial project setup, contributing to its architecture, feature development, security, and ongoing maintenance.
+
+Areas of involvement include:
+
+- Designing the command and action handling architecture
+- Developing community management features
+- Improving type safety and maintainability
+- Investigating and fixing access control issues
+- Planning architectural refactoring toward a DDD-inspired structure
+
+</details>
 
 ## Education
 
@@ -48,6 +114,7 @@ Responsibilities and experience include:
 - Contributing to the modernization of a PHP codebase exceeding 100,000 lines using Hono
 - Improving code maintainability while preserving existing behavior
 - Investigating implementation details and runtime behavior to support reliable technical decisions
+- Preparing engineering documentation for mobile application development, distribution, and release workflows
 
 </details>
 
@@ -156,8 +223,19 @@ Scope of work included:
 </details>
 
 ## Works
+
+- 2026 - [Dupin Extension Framework](https://tanahiro2010.github.io/dupin-extension-framework/)
+  <span class="meta">- OSS | Framework for building Dupin extensions with a focus on developer experience, declarative APIs, and maintainability</span>
+- 2026 - [Dupin QR Plugin](https://github.com/tanahiro2010/dupin-qr-plugin)
+  <span class="meta">- OSS | QR code generation extension for Dupin</span>
+- 2026 - [Dupin Discord Memo Plugin](https://github.com/tanahiro2010/dupin-discord-memo-plugin)
+  <span class="meta">- OSS | Dupin extension for quickly sending notes to Discord</span>
+- 2026 - Dupin Kill Process Plugin
+  <span class="meta">- OSS | Process management extension for Dupin</span>
+- 2026 - Dupin Translator Plugin
+  <span class="meta">- OSS | Translation extension for Dupin</span>
 - 2026 - [ghusage](https://ghusage.under18.dev)
-  <span class="meta">- OSS | GitHub usage statistics CLI tool</span>
+  <span class="meta">- OSS | GitHub activity and usage statistics CLI tool written in Rust</span>
 - 2026 - [Veritas](https://veritas.under18.dev)
   <span class="meta">- OSS | Test quality analysis and verification toolkit combining mutation testing, property-based testing, static analysis, and formal verification</span>
 - 2026 - [ippon-slides](https://ippon.under18.dev)
@@ -175,11 +253,19 @@ Scope of work included:
 - 2026 - E.D.I.T.H
   <span class="meta">- Project | Communication assistance system for smart glasses (Alpha+ Project)</span>
 
-
 ## Awards
 
-- 2025 - 1st GA Web Novel Contest <span class="meta">- Passed the preliminary selection round</span>
-- 2024 - Neo-Page Novel Export Contest <span class="meta">- Passed the preliminary selection round</span>
+- 2025 - 1st GA Web Novel Contest
+  <span class="meta">- Passed the preliminary selection round</span>
+- 2024 - Neo-Page Novel Export Contest
+  <span class="meta">- Passed the preliminary selection round</span>
+
+## Programs
+
+- 2026 - AKATSUKI
+  <span class="meta">- Selected participant</span>
+- 2026 - Alpha+ Project
+  <span class="meta">- 4th Generation</span>
 
 ## Interviews
 
@@ -193,18 +279,93 @@ Scope of work included:
 
 ## Talks
 
-- 2026 - [飯島春樹さんとのパネルディスカッション (ja)](https://sglt.under18.dev/sessions/panel-discussion) <span class="meta">- Sanda / LT 2026</span>
-- 2026 - [コミュニティ活動 のすゝめ (ja)](https://sglt.under18.dev/sessions/lets_event) <span class="meta">- Sanda / LT 2026</span>
-- 2026 - [個人開発者よ、Hono を使え (ja)](https://speakerdeck.com/tanahiro2010/kojin-kaihatsusha-yo-hono-o-tsukae-ojisan-ver) <span class="meta">- Hono Conference Tokyo 2026</span>
-- 2026 - [Serverless のすゝめ (ja)](https://speakerdeck.com/tanahiro2010/serverless-no-susume) <span class="meta">- Serverless LT</span>
-- 2026 - [OSS コミュニティがくれた「人との繋がり」 (ja)](https://speakerdeck.com/tanahiro2010/osskomiyuniteigakureta-ren-tonoxi-gari) <span class="meta">- Open Source Conference Kyoto 2026</span>
-- 2026 - [WebMCP を作って Antigravity IDE から呼び出してみよう！(ja)](https://learn.gdgs.jp/webmcp-agent/) <span class="meta">- Google I/O Extended Osaka</span>
+- 2026 - [飯島春樹さんとのパネルディスカッション (ja)](https://sglt.under18.dev/sessions/panel-discussion)
+  <span class="meta">- Sanda / LT 2026</span>
+- 2026 - [コミュニティ活動 のすゝめ (ja)](https://sglt.under18.dev/sessions/lets_event)
+  <span class="meta">- Sanda / LT 2026</span>
+- 2026 - [個人開発者よ、Hono を使え (ja)](https://speakerdeck.com/tanahiro2010/kojin-kaihatsusha-yo-hono-o-tsukae-ojisan-ver)
+  <span class="meta">- Hono Conference Tokyo 2026</span>
+- 2026 - [Serverless のすゝめ (ja)](https://speakerdeck.com/tanahiro2010/serverless-no-susume)
+  <span class="meta">- Serverless LT</span>
+- 2026 - [OSS コミュニティがくれた「人との繋がり」 (ja)](https://speakerdeck.com/tanahiro2010/osskomiyuniteigakureta-ren-tonoxi-gari)
+  <span class="meta">- Open Source Conference Kyoto 2026</span>
+- 2026 - [WebMCP を作って Antigravity IDE から呼び出してみよう！(ja)](https://learn.gdgs.jp/webmcp-agent/)
+  <span class="meta">- Google I/O Extended Osaka</span>
 
 ## Community
 
-- 2026 - [Hono Conference Tokyo 2026](https://honoconf.dev/2026) Core Staff
-- 2026 - [Under18 Developers](https://under18.dev) Founder
-- 2026 - [GDG Greater Kwansai](https://gdgkwansai.connpass.com/) Padawan Organizer
+<details>
+<summary>2026 - Present - <a href="https://under18.dev">Under18 Developers</a> - Founder</summary>
+
+Founded a developer community dedicated to supporting young developers and creating opportunities for them to participate in the broader technology ecosystem.
+
+Activities include:
+
+- Organizing technical meetups, lightning talks, and community events
+- Creating opportunities for young developers to connect with experienced engineers
+- Coordinating event operations, sponsorships, and external partnerships
+- Developing and maintaining community websites and internal systems
+- Building authentication and operational infrastructure for community activities
+- Supporting open source development under the organization
+- Establishing sustainable funding mechanisms through sponsorships and GitHub Sponsors
+
+Links:
+
+- [Website](https://under18.dev)
+- [GitHub](https://github.com/under18dev)
+- [Support Us](https://under18.dev/support/)
+
+</details>
+
+<details>
+<summary>2026 - <a href="https://honoconf.dev/2026">Hono Conference Tokyo 2026</a> - Core Staff / Speaker</summary>
+
+Contributed to the organization and operation of Hono Conference Tokyo 2026 while also participating as a technical speaker.
+
+Responsibilities and activities included:
+
+- Supporting conference planning and operations
+- Coordinating technical sessions and track operations
+- Communicating with speakers and other organizers
+- Supporting on-site conference operations
+- Delivering a technical presentation about Hono and its adoption by independent developers
+
+</details>
+
+<details>
+<summary>2026 - Present - <a href="https://gdgkwansai.connpass.com/">GDG Greater Kwansai</a> - Padawan Organizer</summary>
+
+Involved in the organization of Google Developer Group activities in the Kansai region.
+
+Activities include:
+
+- Supporting developer community events
+- Contributing to technical workshops and hands-on learning sessions
+- Developing educational materials for Google I/O Extended Osaka
+- Supporting event promotion and community engagement
+- Collaborating with organizers and developers across the GDG ecosystem
+
+</details>
+
+<details>
+<summary>2026 - <a href="https://sglt.under18.dev">Sanda / LT 2026</a> - Founder / Organizer</summary>
+
+Organized a lightning talk event as part of the Sanda Gakuen school festival.
+
+The event aimed to introduce students to technical communities, engineering, and perspectives beyond their usual school environment.
+
+Responsibilities included:
+
+- Planning and organizing the event
+- Recruiting and coordinating speakers
+- Developing the event website
+- Managing session schedules and event operations
+- Delivering presentations and participating in panel discussions
+
+The event brought together approximately 60 participants and 20 speakers.
+
+</details>
+
 - 2026 - AI Talks Night Staff
 - 2026 - [STECH](https://stech.jinnen.co.jp/) Member
 - 2026 - [Alpha+ Project](https://greek-academy.org/) 4th Generation
@@ -214,6 +375,80 @@ Scope of work included:
 - 2023 - 2026 - TeamZisty SubOwner
 
 ## Contributions
+
+Selected contributions to open source projects, including bug fixes, technical investigations, security reports, documentation improvements, architectural proposals, and code reviews.
+
+### Developer Tools and Runtimes
+
+<details>
+<summary><a href="https://github.com/ccusage/ccusage">ccusage/ccusage</a> - CLI usage analytics for AI coding tools</summary>
+
+Maintainer of ccusage, contributing to project maintenance, performance investigations, and code reviews.
+
+Areas of contribution include:
+
+- Identifying potential performance optimization opportunities
+- Reviewing changes to data processing and aggregation logic
+- Evaluating the impact of implementation changes on memory consumption
+- Assessing trade-offs between execution speed, memory efficiency, and maintainability
+- Reviewing performance-related pull requests and regression fixes
+
+Selected pull request reviews:
+
+- [#2642](https://github.com/ccusage/ccusage/pull/2642)
+- [#2643](https://github.com/ccusage/ccusage/pull/2643)
+- [#2645](https://github.com/ccusage/ccusage/pull/2645)
+
+</details>
+
+<details>
+<summary><a href="https://github.com/dupinapp/dupin">dupinapp/dupin</a> - Open source extensible macOS launcher</summary>
+
+Maintainer and continuous contributor to Dupin.
+
+Contributions span the launcher interface, extension system, settings interface, developer tooling, and upstream dependency investigations.
+
+Selected contributions include:
+
+- Improving vertical spacing in empty-selection states ([#545](https://github.com/dupinapp/dupin/pull/545))
+- Improving responsive behavior in the extension management interface ([#558](https://github.com/dupinapp/dupin/pull/558))
+- Contributing follow-up improvements to the extension interface ([#559](https://github.com/dupinapp/dupin/pull/559))
+- Investigating Japanese IME input failures and interactions with the underlying windowing framework ([#561](https://github.com/dupinapp/dupin/issues/561))
+- Investigating upstream framework behavior and collaborating on fixes
+- Contributing to discussions about extension entry point conventions
+- Proposing improvements to launcher appearance configuration
+- Investigating extension permission handling and initialization behavior
+- Investigating extension state persistence and panel lifecycle issues
+- Investigating extension installation and update workflows
+- Developing extensions and independent framework tooling for the Dupin ecosystem
+
+Selected pull request reviews:
+
+- [#575](https://github.com/dupinapp/dupin/pull/575)
+- [#576](https://github.com/dupinapp/dupin/pull/576)
+- [#580](https://github.com/dupinapp/dupin/pull/580)
+- [#604](https://github.com/dupinapp/dupin/pull/604)
+- [#611](https://github.com/dupinapp/dupin/pull/611)
+- [#619](https://github.com/dupinapp/dupin/pull/619)
+
+</details>
+
+<details>
+<summary><a href="https://github.com/anomalyco/rune">anomalyco/rune</a> - Rust UI framework</summary>
+
+Investigated and reported an upstream issue encountered during the development and maintenance of Dupin.
+
+Contributions included:
+
+- Tracing application behavior to the underlying UI framework
+- Investigating the relevant implementation and runtime behavior
+- Developing and validating a proposed correction in a fork
+- Reporting the issue upstream in accordance with the repository's contribution policy
+- Collaborating indirectly with the upstream maintainers through issue reporting
+
+The upstream maintainers subsequently implemented a fix with additional regression coverage ([#2827](https://github.com/anomalyco/rune/pull/2827)).
+
+</details>
 
 <details>
 <summary><a href="https://github.com/mizchi/mutator">mizchi/mutator</a> - Mutation testing framework for JavaScript and TypeScript</summary>
@@ -237,17 +472,42 @@ These investigations involved minimal reproductions, generated-code inspection, 
 </details>
 
 <details>
+<summary><a href="https://github.com/Bokuchi-Editor/bokuchi">Bokuchi-Editor/bokuchi</a> - Open source lightweight Markdown editor</summary>
+
+Continuous contributor to an open source Markdown editor built with React and Tauri.
+
+Contributions include security improvements, bug fixes, performance investigations, and user experience enhancements.
+
+- Fixed a stored XSS vulnerability in the Markdown preview by introducing DOMPurify sanitization, while preserving KaTeX, Mermaid, and syntax highlighting output ([#371](https://github.com/Bokuchi-Editor/bokuchi/pull/371))
+- Fixed CSV paste handling so that quoted fields containing commas, escaped quotes, and newlines convert into valid Markdown tables ([#475](https://github.com/Bokuchi-Editor/bokuchi/pull/475))
+- Fixed header separator logic in HTML table conversion and added tests ([#463](https://github.com/Bokuchi-Editor/bokuchi/pull/463))
+- Fixed key-repeat and load-race bugs in the typing game and Konami code features ([#462](https://github.com/Bokuchi-Editor/bokuchi/pull/462))
+- Fixed a bug where the preview did not update when switching files ([#509](https://github.com/Bokuchi-Editor/bokuchi/pull/509))
+- Submitted improvements to preserve expanded `<details>` sections and code/diagram scroll positions across preview re-renders ([#618](https://github.com/Bokuchi-Editor/bokuchi/pull/618), [#622](https://github.com/Bokuchi-Editor/bokuchi/pull/622))
+- Submitted a fix for PDF export of CSS gradient backgrounds ([#621](https://github.com/Bokuchi-Editor/bokuchi/pull/621))
+- Proposed a startup performance improvement using lazy-loaded i18n locales and syntax highlighting, with browser benchmark results ([#624](https://github.com/Bokuchi-Editor/bokuchi/pull/624))
+- Investigated local image resolution issues on Windows and in exports ([#625](https://github.com/Bokuchi-Editor/bokuchi/pull/625))
+- Proposed a fix for folder-tree path normalization during file renaming ([#626](https://github.com/Bokuchi-Editor/bokuchi/pull/626))
+- Reported readability and contrast problems in diff code block previews under the dark theme, including reproduction steps and screenshots ([#636](https://github.com/Bokuchi-Editor/bokuchi/issues/636))
+- Continued contributing improvements through additional pull requests ([#637](https://github.com/Bokuchi-Editor/bokuchi/pull/637))
+- Proposed feature requests including filename syntax in fenced code blocks and a separate preview window
+
+</details>
+
+### Cloud Infrastructure and AI Ecosystems
+
+<details>
 <summary><a href="https://github.com/google/skills">google/skills</a> - Official collection of AI agent skills by Google</summary>
 
 Identified and reported an RFC compliance issue in Google's DPoP adoption skill, supported by specification analysis and empirical testing.
 
 Details:
 
-- Identified that the skill recommended deriving the DPoP `jti` claim deterministically from an OAuth authorization code, potentially generating identical identifiers for multiple proofs
-- Demonstrated that this guidance conflicts with the per-proof uniqueness requirement defined in RFC 9449 Section 4.2
-- Proposed generating a fresh cryptographically random `jti` for every DPoP proof, including authorization code exchanges, token refreshes, and nonce retries
+- Identified guidance that could conflict with the per-proof uniqueness requirement defined in RFC 9449 Section 4.2
+- Investigated the documented approach against the specification and observed implementation behavior
+- Proposed a specification-compliant approach to generating unique proof identifiers
 - Prepared a documentation-only correction in a fork and submitted the findings as an Issue in accordance with the repository's contribution policy, which does not accept external pull requests ([#236](https://github.com/google/skills/issues/236))
-- Provided supporting research from independent testing of Google's OAuth DPoP implementation, including observations of proof reuse under tested conditions ([Technical write-up](https://blog.tanahiro2010.com/articles/google-oauth-dpop/))
+- Provided supporting research from independent testing of Google's OAuth DPoP implementation ([Technical write-up](https://blog.tanahiro2010.com/articles/google-oauth-dpop/))
 
 </details>
 
@@ -258,7 +518,7 @@ Reported and investigated a permission-handling issue in Cloudflare's official M
 
 Details:
 
-- Found that list endpoints filtered down to zero results by OAuth scope returned `200` with an empty result, so no scope challenge was ever raised and agents reported the account as empty
+- Identified incorrect handling of permission-filtered list responses, resulting in misleading empty account information
 - Measured the behavior against a real OAuth grant to distinguish permission-filtered lists from genuinely empty ones, and reported the finding with reproduction data ([#302](https://github.com/cloudflare/mcp/issues/302))
 - Submitted an implementation with unit tests and end-to-end tests ([#304](https://github.com/cloudflare/mcp/pull/304))
 - The maintainers' fix ([#305](https://github.com/cloudflare/mcp/pull/305)) was built on this report and branch, and has been merged
@@ -299,27 +559,20 @@ Contributions included:
 </details>
 
 <details>
-<summary><a href="https://github.com/Bokuchi-Editor/bokuchi">Bokuchi-Editor/bokuchi</a> - Open source lightweight Markdown editor</summary>
+<summary><a href="https://github.com/lapras-inc/lapras-mcp-server">lapras-inc/lapras-mcp-server</a> - Open source MCP server for Lapras.com</summary>
 
-Continuous contributor to an open source Markdown editor built with React and Tauri.
+Improved the reliability of the API client in LAPRAS's official MCP server ([#14](https://github.com/lapras-inc/lapras-mcp-server/pull/14)).
 
-Contributions include security improvements, bug fixes, performance investigations, and user experience enhancements.
+Contributions included:
 
-- Fixed a stored XSS vulnerability in the Markdown preview by introducing DOMPurify sanitization, while preserving KaTeX, Mermaid, and syntax highlighting output ([#371](https://github.com/Bokuchi-Editor/bokuchi/pull/371))
-- Fixed CSV paste handling so that quoted fields containing commas, escaped quotes, and newlines convert into valid Markdown tables ([#475](https://github.com/Bokuchi-Editor/bokuchi/pull/475))
-- Fixed header separator logic in HTML table conversion and added tests ([#463](https://github.com/Bokuchi-Editor/bokuchi/pull/463))
-- Fixed key-repeat and load-race bugs in the typing game and Konami code features ([#462](https://github.com/Bokuchi-Editor/bokuchi/pull/462))
-- Fixed a bug where the preview did not update when switching files ([#509](https://github.com/Bokuchi-Editor/bokuchi/pull/509))
-- Submitted improvements to preserve expanded `<details>` sections and code/diagram scroll positions across preview re-renders ([#618](https://github.com/Bokuchi-Editor/bokuchi/pull/618), [#622](https://github.com/Bokuchi-Editor/bokuchi/pull/622))
-- Submitted a fix for PDF export of CSS gradient backgrounds ([#621](https://github.com/Bokuchi-Editor/bokuchi/pull/621))
-- Proposed a startup performance improvement using lazy-loaded i18n locales and syntax highlighting, with browser benchmark results ([#624](https://github.com/Bokuchi-Editor/bokuchi/pull/624))
-- Investigated local image resolution issues on Windows and in exports ([#625](https://github.com/Bokuchi-Editor/bokuchi/pull/625))
-- Proposed a fix for folder-tree path normalization during file renaming ([#626](https://github.com/Bokuchi-Editor/bokuchi/pull/626))
-- Reported readability and contrast problems in diff code block previews under the dark theme, including reproduction steps and screenshots ([#636](https://github.com/Bokuchi-Editor/bokuchi/issues/636))
-- Continued contributing improvements through additional pull requests ([#637](https://github.com/Bokuchi-Editor/bokuchi/pull/637))
-- Proposed feature requests including filename syntax in fenced code blocks and a separate preview window
+- Adding Zod schema validation for API responses
+- Explicitly specifying `application/json` as the request Content-Type
+- Adding error logging to improve debuggability
+- Correcting typos in class names and return values
 
 </details>
+
+### Web Applications and Community Infrastructure
 
 <details>
 <summary><a href="https://github.com/gdg-jp/gdgjp">gdg-jp/gdgjp</a> - Community platform for Google Developer Groups in Japan</summary>
@@ -333,20 +586,6 @@ Contributions included:
 - Added chapter membership authorization through `canUseQrScanner()`, returning HTTP `403` when access is not permitted
 - Standardized exception handling with endpoint-specific logging and HTTP `500` responses
 - Simplified route handlers by separating authentication concerns from connpass API proxy logic
-
-</details>
-
-<details>
-<summary><a href="https://github.com/lapras-inc/lapras-mcp-server">lapras-inc/lapras-mcp-server</a> - Open source MCP server for Lapras.com</summary>
-
-Improved the reliability of the API client in LAPRAS's official MCP server ([#14](https://github.com/lapras-inc/lapras-mcp-server/pull/14)).
-
-Contributions included:
-
-- Adding Zod schema validation for API responses
-- Explicitly specifying `application/json` as the request Content-Type
-- Adding error logging to improve debuggability
-- Correcting typos in class names and return values
 
 </details>
 
@@ -381,16 +620,41 @@ Contributions included:
 
 ## Writing
 
-- [Blog articles](https://blog.tanahiro2010.com/) <span class="meta">- Tech articles and tutorials</span>
-- [Zenn articles](https://zenn.dev/tanahiro2010) <span class="meta">- Tech articles and tutorials</span>
-- [HatenaBlog articles](https://tanahiro2010.hatenablog.jp) <span class="meta">- Tech articles and essays</span>
-- [Dev.to articles](https://dev.to/tanahiro2010) <span class="meta">- Tech articles and tutorials</span>
-- [Kakuyomu novels](https://kakuyomu.jp/users/tanahiro2010) <span class="meta">- Original novels and short stories</span>
+- [Blog articles](https://blog.tanahiro2010.com/)
+  <span class="meta">- Technical articles, investigations, and tutorials</span>
+- [Zenn articles](https://zenn.dev/tanahiro2010)
+  <span class="meta">- Tech articles and tutorials</span>
+- [HatenaBlog articles](https://tanahiro2010.hatenablog.jp)
+  <span class="meta">- Tech articles and essays</span>
+- [Dev.to articles](https://dev.to/tanahiro2010)
+  <span class="meta">- Tech articles and tutorials</span>
+- [Kakuyomu novels](https://kakuyomu.jp/users/tanahiro2010)
+  <span class="meta">- Original novels and short stories</span>
+
+## Sponsorship
+
+I actively maintain and contribute to open source software while organizing developer communities and building independent projects.
+
+Sponsorship helps me continue these activities by supporting:
+
+- Open source development and maintenance
+- Technical research and experimentation
+- Infrastructure and development costs
+- Developer community events
+- Conference participation and technical speaking
+- Educational resources for young developers
+
+If you find my work useful or would like to support my continued contributions, consider sponsoring me or Under18 Developers.
+
+- [Sponsor me on GitHub](https://github.com/sponsors/tanahiro2010)
+- [Sponsor Under18 Developers](https://github.com/sponsors/under18dev)
+- [Support Under18 Developers](https://under18.dev/support/)
 
 ## Accounts
 
 - [X / tanahiro2010](https://x.com/tanahiro2010)
 - [GitHub / tanahiro2010](https://github.com/tanahiro2010)
+- [GitHub Sponsors / tanahiro2010](https://github.com/sponsors/tanahiro2010)
 - [Zenn / tanahiro2010](https://zenn.dev/tanahiro2010)
-- [Qiita / tanahiro2010](https://qiita.com/tanahiro2010)
+- [Qiita / tanahahiro2010](https://qiita.com/tanahiro2010)
 - [Email / tanahiro2010](mailto:hirohisa@g.under18.dev)
