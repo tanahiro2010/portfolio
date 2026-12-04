@@ -1,14 +1,3 @@
-
-# Hirohisa Tanaka
-
-Software Engineer / Open Source Maintainer / DevRel
-
-- [Slides](https://slides.tanahiro2010.com/)
-- [Blog](https://blog.tanahiro2010.com/)
-- [X](https://x.com/tanahiro2010)
-- [GitHub](https://github.com/tanahiro2010)
-
-
 # Hirohisa Tanaka
 
 Software Engineer / OSS Maintainer / DevRel
@@ -22,7 +11,7 @@ Software Engineer / OSS Maintainer / DevRel
 
 - Software Engineer / DevRel / Technical Speaker
 - Hono / Cloudflare Workers / TypeScript / Rust / Go
-- OSS Maintainer (ccusage, Dupin) / Community Organizer
+- OSS Maintainer ([ccusage](https://ccusage.com/), [Dupin](https://dupin.app/)) / Community Organizer
 
 ## Interests
 
