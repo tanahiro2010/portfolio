@@ -372,6 +372,8 @@ The event brought together approximately 60 participants and 20 speakers.
 
 Selected contributions to open source projects, including bug fixes, technical investigations, security reports, documentation improvements, architectural proposals, and code reviews.
 
+<details>
+  
 <summary><a href="https://github.com/anomalyco/rune">anomalyco/rune</a> - Rust UI framework</summary>
 
 Investigated and reported an upstream issue encountered during the development and maintenance of Dupin.
