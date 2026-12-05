@@ -434,8 +434,6 @@ Contributions include security improvements, bug fixes, performance investigatio
 
 </details>
 
-### Cloud Infrastructure and AI Ecosystems
-
 <details>
 <summary><a href="https://github.com/google/skills">google/skills</a> - Official collection of AI agent skills by Google</summary>
 
