@@ -1,6 +1,6 @@
+
 ---
 import Base from "@/layouts/Base.astro";
-// 本文は src/data/home.md に書く。ここではデザインを当てるだけ。
 import { Content } from "@/data/home.md";
 
 const title = "Hirohisa Tanaka / tanahiro2010";
@@ -9,7 +9,7 @@ const description =
 ---
 
 <Base title={title} description={description}>
-  <main id="main">
+  <main id="main" class="portfolio">
     <Content />
 
     <footer>© Hirohisa Tanaka</footer>
@@ -17,99 +17,199 @@ const description =
 </Base>
 
 <style is:global>
-  :root {
+  body:has(> .portfolio) {
     color-scheme: light;
-    --text: #111;
-    --muted: #555;
-    --border: #ddd;
-    --bg: rgb(255, 255, 255);
-    --link: #0645ad;
-  }
-
-  * {
-    box-sizing: border-box;
-  }
-
-  body {
     margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    background-color: var(--bg);
+    background: #fff;
+    color: #111;
     font-family:
-      system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      system-ui, -apple-system, BlinkMacSystemFont,
+      "Segoe UI", sans-serif;
     font-size: 16px;
     line-height: 1.7;
-    /* global.css の設定を打ち消してブラウザ標準に戻す */
     -webkit-font-smoothing: auto;
     text-rendering: auto;
     font-feature-settings: normal;
   }
 
-  ::selection {
+  .portfolio {
+    --text: #111;
+    --muted: #555;
+    --border: #ddd;
+    --link: #0645ad;
+
+    --content-width: 720px;
+    --page-gutter: clamp(16px, 4vw, 32px);
+    --list-indent: 1.5em;
+    --item-spacing: 0.25rem;
+    --paragraph-spacing: 0.75rem;
+    --section-spacing: 2rem;
+
+    box-sizing: border-box;
+    width: 100%;
+    max-width: calc(
+      var(--content-width) + var(--page-gutter) * 2
+    );
+    margin: 40px auto 56px;
+    padding-inline: var(--page-gutter);
+    overflow-wrap: anywhere;
+  }
+
+  .portfolio ::selection {
     background: highlight;
     color: highlighttext;
   }
 
-  main {
-    width: min(720px, calc(100% - 32px));
-    margin: 40px auto 56px;
-  }
+  /* Typography */
 
-  main h1,
-  main h2 {
-    line-height: 1.25;
-    /* global.css のセリフ体・細字を打ち消す */
+  .portfolio h1,
+  .portfolio h2,
+  .portfolio h3 {
     font-family: inherit;
-    font-weight: bold;
+    font-weight: 700;
     letter-spacing: normal;
+    line-height: 1.25;
   }
 
-  main h1 {
+  .portfolio h1 {
     margin: 0 0 8px;
     font-size: 2rem;
   }
 
-  main h2 {
-    margin: 32px 0 8px;
-    padding-top: 20px;
-    border-top: 1px solid var(--border);
+  .portfolio h2 {
+    margin: var(--section-spacing) 0 12px;
+    padding-block-start: 20px;
+    border-block-start: 1px solid var(--border);
     font-size: 1.25rem;
   }
 
-  main p {
-    margin: 0 0 12px;
+  .portfolio h3 {
+    margin: 1.25rem 0 0.5rem;
+    font-size: 1.125rem;
   }
 
-  main ul {
+  .portfolio p {
+    margin: 0 0 var(--paragraph-spacing);
+  }
+
+  .portfolio strong {
+    font-weight: 700;
+  }
+
+  /* Lists */
+
+  .portfolio ul,
+  .portfolio ol {
     margin: 0;
-    padding-left: 1.4rem;
-    /* preflight で消えるリストの点を戻す */
-    list-style: disc;
+    padding-inline-start: var(--list-indent);
+    list-style-position: outside;
   }
 
-  main li {
-    margin: 4px 0;
+  .portfolio ul {
+    list-style-type: disc;
   }
 
-  main a {
+  .portfolio ol {
+    list-style-type: decimal;
+  }
+
+  .portfolio li {
+    margin-block: var(--item-spacing);
+  }
+
+  .portfolio li > p {
+    margin-block-end: 0;
+  }
+
+  .portfolio li > ul {
+    list-style-type: circle;
+  }
+
+  /* Disclosure / Details */
+
+  .portfolio details {
+    margin-block: var(--item-spacing);
+    padding-inline-start: var(--list-indent);
+  }
+
+  .portfolio summary {
+    position: relative;
+    display: list-item;
+    list-style: none;
+    cursor: pointer;
+  }
+
+  .portfolio summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .portfolio summary::marker {
+    content: "";
+  }
+
+  .portfolio summary::before {
+    content: "";
+    position: absolute;
+    inset-inline-start: calc(-1 * var(--list-indent) + 0.45em);
+    inset-block-start: 0.85em;
+
+    width: 0.48em;
+    height: 0.56em;
+    background: currentColor;
+
+    clip-path: polygon(0 0, 100% 50%, 0 100%);
+    transform: translateY(-50%);
+    transform-origin: center;
+  }
+
+  .portfolio details[open] > summary::before {
+    transform: translateY(-50%) rotate(90deg);
+  }
+
+  .portfolio details[open] > summary {
+    margin-block-end: var(--paragraph-spacing);
+  }
+
+  .portfolio details > :last-child:not(summary) {
+    margin-block-end: 0;
+  }
+
+  .portfolio details[open] {
+    margin-block-end: 1rem;
+  }
+
+  .portfolio details > p + ul,
+  .portfolio details > p + ol {
+    margin-block-start: -0.25rem;
+    margin-block-end: var(--paragraph-spacing);
+  }
+
+  /* Links */
+
+  .portfolio a {
     color: var(--link);
-    /* preflight で消える下線を戻す */
     text-decoration: underline;
     text-decoration-thickness: 1px;
     text-underline-offset: 2px;
   }
 
-  main strong {
-    font-weight: bold;
+  .portfolio a:hover {
+    text-decoration-thickness: 2px;
   }
 
-  /* 名前直後の段落 = リード文 (.lead) */
-  main h1 + p {
+  .portfolio :focus-visible {
+    outline: 2px solid var(--link);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  /* Profile header */
+
+  .portfolio > h1 + p {
     color: var(--muted);
   }
 
-  /* リード文直後のリスト = アカウントリンクの横並び (.links) */
-  main h1 + p + ul {
+  .portfolio > h1 + p + ul {
     display: flex;
     flex-wrap: wrap;
     gap: 6px 12px;
@@ -118,19 +218,44 @@ const description =
     list-style: none;
   }
 
-  main h1 + p + ul li {
+  .portfolio > h1 + p + ul > li {
     margin: 0;
   }
 
-  .meta {
+  /* Metadata */
+
+  .portfolio .meta {
     color: var(--muted);
   }
 
-  main footer {
-    margin-top: 40px;
-    padding-top: 20px;
-    border-top: 1px solid var(--border);
+  /* Inline code */
+
+  .portfolio code {
+    font-size: 0.875em;
+    overflow-wrap: anywhere;
+  }
+
+  /* Footer */
+
+  .portfolio footer {
+    margin-block-start: 40px;
+    padding-block-start: 20px;
+    border-block-start: 1px solid var(--border);
     color: var(--muted);
     font-size: 0.95rem;
+  }
+
+  /* Mobile */
+
+  @media (max-width: 480px) {
+    .portfolio {
+      margin-block: 24px 40px;
+      --list-indent: 1.4em;
+      --section-spacing: 1.75rem;
+    }
+
+    .portfolio h1 {
+      font-size: 1.75rem;
+    }
   }
 </style>
