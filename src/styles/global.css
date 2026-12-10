@@ -20,7 +20,20 @@
 
 @layer base {
   :root {
-    color-scheme: light;
+    color-scheme: light dark;
+  }
+
+  /* Dark palette shared with tanahiro2010/slides */
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-paper: #121212;
+      --color-paper-2: #1a1a1a;
+      --color-ink: #e8e8e8;
+      --color-muted: #9a9a9a;
+      --color-line: #333;
+      --color-accent: #ff6b6b;
+      --color-accent-soft: #7a3a3a;
+    }
   }
 
   html {

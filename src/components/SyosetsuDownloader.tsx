@@ -92,9 +92,9 @@ export default function SyosetsuDownloader() {
           autoComplete="off"
           placeholder="https://kakuyomu.jp/works/..."
           required
-          className="w-full border border-[#ded8cb] bg-transparent px-4 py-3 text-base text-[#17160f] outline-none transition-colors placeholder:text-[#6d685c] focus:border-[#17160f]"
+          className="w-full border border-line bg-transparent px-4 py-3 text-base text-ink outline-none transition-colors placeholder:text-muted focus:border-ink"
         />
-        <p className="mt-2 text-sm text-[#6d685c]">
+        <p className="mt-2 text-sm text-muted">
           現在サポートしているのは Kakuyomu の作品ページです。
         </p>
       </div>
@@ -102,7 +102,7 @@ export default function SyosetsuDownloader() {
       <button
         type="submit"
         disabled={isLoading}
-        className="inline-flex items-center gap-2 bg-[#17160f] px-6 py-3 text-sm font-medium uppercase tracking-widest text-[#f6f4ee] transition-colors hover:bg-[#c8452f] disabled:cursor-not-allowed disabled:opacity-50"
+        className="inline-flex items-center gap-2 bg-ink px-6 py-3 text-sm font-medium uppercase tracking-widest text-paper transition-colors hover:bg-accent disabled:cursor-not-allowed disabled:opacity-50"
       >
         {isLoading ? "Downloading…" : "Download"}
       </button>
@@ -110,7 +110,7 @@ export default function SyosetsuDownloader() {
       {status.kind === "error" && (
         <p
           role="alert"
-          className="border-l-2 border-[#c8452f] bg-[#c8452f]/5 px-4 py-3 text-sm text-[#c8452f]"
+          className="border-l-2 border-accent bg-accent/5 px-4 py-3 text-sm text-accent"
         >
           {status.message}
         </p>
@@ -118,7 +118,7 @@ export default function SyosetsuDownloader() {
       {status.kind === "success" && (
         <p
           role="status"
-          className="border-l-2 border-[#17160f] bg-[#17160f]/5 px-4 py-3 text-sm"
+          className="border-l-2 border-ink bg-ink/5 px-4 py-3 text-sm"
         >
           ダウンロードが完了しました。
         </p>

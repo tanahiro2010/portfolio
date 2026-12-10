@@ -16,11 +16,29 @@ const description =
 </Base>
 
 <style is:global>
+  :root {
+    --bg: #fff;
+    --text: #111;
+    --muted: #555;
+    --border: #ddd;
+    --link: #0645ad;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121212;
+      --text: #e8e8e8;
+      --muted: #9a9a9a;
+      --border: #333;
+      --link: #7ab4ff;
+    }
+  }
+
   body:has(> .portfolio) {
-    color-scheme: light;
+    color-scheme: light dark;
     margin: 0;
-    background: #fff;
-    color: #111;
+    background: var(--bg);
+    color: var(--text);
     font-family:
       system-ui, -apple-system, BlinkMacSystemFont,
       "Segoe UI", sans-serif;
@@ -32,11 +50,6 @@ const description =
   }
 
   .portfolio {
-    --text: #111;
-    --muted: #555;
-    --border: #ddd;
-    --link: #0645ad;
-
     --content-width: 720px;
     --page-gutter: clamp(16px, 4vw, 32px);
     --list-indent: 1.5em;
